@@ -6,13 +6,13 @@ export const TEST_DATA: Section[] = [
     title: 'Grammar',
     instruction: '1 Underline and correct the mistakes in the sentences.',
     questions: [
-      { id: 'g1-1', type: 'fill', instruction: '1 I would loving to visit the US.', text: '[blank]', correctAnswers: ['love'], isExample: true },
-      { id: 'g1-2', type: 'fill', instruction: '2 Do you like to watch a film this evening?', text: '[blank]', correctAnswers: ['Would you like'] },
-      { id: 'g1-3', type: 'fill', instruction: '3 Jon would loving to speak French.', text: '[blank]', correctAnswers: ['would love'] },
-      { id: 'g1-4', type: 'fill', instruction: '4 Where would you like living?', text: '[blank]', correctAnswers: ['to live'] },
-      { id: 'g1-5', type: 'fill', instruction: '5 Linda is like to go to the cinema.', text: '[blank]', correctAnswers: ['would like'] },
-      { id: 'g1-6', type: 'fill', instruction: '6 A: Would you like to be a teacher? B: No, I would.', text: '[blank]', correctAnswers: ['wouldn’t', 'would not'] },
-      { id: 'g1-7', type: 'fill', instruction: '7 They would to love to sing songs.', text: '[blank]', correctAnswers: ['would love'] },
+      { id: 'g1-1', type: 'fill', instruction: '', text: '1 I would loving to visit the US. Answer: [blank]', correctAnswers: ['love'], isExample: true },
+      { id: 'g1-2', type: 'fill', instruction: '', text: '2 Do you like to watch a film this evening? Answer: [blank]', correctAnswers: ['Would you like'] },
+      { id: 'g1-3', type: 'fill', instruction: '', text: '3 Jon would loving to speak French. Answer: [blank]', correctAnswers: ['would love'] },
+      { id: 'g1-4', type: 'fill', instruction: '', text: '4 Where would you like living? Answer: [blank]', correctAnswers: ['to live'] },
+      { id: 'g1-5', type: 'fill', instruction: '', text: '5 Linda is like to go to the cinema. Answer: [blank]', correctAnswers: ['would like'] },
+      { id: 'g1-6', type: 'fill', instruction: '', text: '6 A: Would you like to be a teacher? B: No, I would. Answer: [blank]', correctAnswers: ['wouldn’t', 'would not'] },
+      { id: 'g1-7', type: 'fill', instruction: '', text: '7 They would to love to sing songs. Answer: [blank]', correctAnswers: ['would love'] },
     ]
   },
   {
@@ -102,7 +102,7 @@ export const TEST_DATA: Section[] = [
       { id: 'f7-5', type: 'fill', instruction: '', text: 'A: We’re going to watch a football match tonight. Would you like to 7 [blank] with us?', correctAnswers: ['come'] },
       { id: 'f7-6', type: 'fill', instruction: '', text: 'B: 8 [blank], I 9 [blank] because I work in the evenings.', correctAnswers: ['Sorry', 'can’t'] },
       { id: 'f7-7', type: 'fill', instruction: '', text: 'A: I’d like to try the new Japanese restaurant on Saturday. Would you like to come with 10 [blank]?', correctAnswers: ['me'] },
-      { id: 'f7-8', type: 'fill', instruction: '', text: 'B: Thank you, but I can’t 11 [blank] I’m busy.', correctAnswers: ['because'] },
+      { id: 'f7-8', type: 'fill', instruction: '', text: 'B: Thank you, but I can’t 11 [blank] I’m busy.', correctAnswers: ['because'], points: 2 },
     ]
   }
 ];
